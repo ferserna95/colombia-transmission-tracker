@@ -1,0 +1,162 @@
+# Reviewed list of sources. `tracker discover` reports published documents missing here.
+# Bulletin editions are the quarter covered; revisions are re-issues of the same quarter.
+sources:
+  - id: bulletin-2025-q1-r1
+    kind: bulletin
+    edition: "2025-q1"
+    revision: 1
+    url: https://docs.upme.gov.co/PromocionSector/Documents/Documentos-interes-convocatorias/Boletin_convocatorias_V3_8-5-.pdf
+  - id: bulletin-2025-q1-r2
+    kind: bulletin
+    edition: "2025-q1"
+    revision: 2
+    url: https://docs.upme.gov.co/PromocionSector/Documents/Documentos-interes-convocatorias/Boletin_convocatorias_V4_12-5-25.pdf
+  - id: bulletin-2025-q2-r1
+    kind: bulletin
+    edition: "2025-q2"
+    revision: 1
+    url: https://docs.upme.gov.co/PromocionSector/Documents/Documentos-interes-convocatorias/Boletin_Convocatorias_v3_abr-jun_2025.pdf
+  - id: bulletin-2025-q2-r2
+    kind: bulletin
+    edition: "2025-q2"
+    revision: 2
+    url: https://docs.upme.gov.co/PromocionSector/Documents/Documentos-interes-convocatorias/Boletin_Convocatorias_v4_abr-jun_2025.pdf
+  - id: bulletin-2025-q3-r1
+    kind: bulletin
+    edition: "2025-q3"
+    revision: 1
+    url: https://docs.upme.gov.co/PromocionSector/Documents/Documentos-interes-convocatorias/Boletin_convocatorias_v4_17-10-2025.pdf
+  - id: bulletin-2025-q4-r1
+    kind: bulletin
+    edition: "2025-q4"
+    revision: 1
+    url: https://docs.upme.gov.co/PromocionSector/Documents/Documentos-interes-convocatorias/Boletin_Convocatorias_2026_I.pdf
+  - id: bulletin-2026-q1-r1
+    kind: bulletin
+    edition: "2026-q1"
+    revision: 1
+    url: https://docs.upme.gov.co/PromocionSector/Documents/Documentos-interes-convocatorias/Boletin_convocatorias_UPME_ene-mar_2026.pdf
+  - id: bulletin-2026-q2-r1
+    kind: bulletin
+    edition: "2026-q2"
+    revision: 1
+    url: https://docs.upme.gov.co/PromocionSector/Documents/Documentos-interes-convocatorias/Boletin_convocatorias_UPME_abr-jun_2026.pdf
+  - id: bulletin-2026-q3-r1
+    kind: bulletin
+    edition: "2026-q3"
+    revision: 1
+    url: https://docs.upme.gov.co/PromocionSector/Documents/Documentos-interes-convocatorias/Boletin_convocatorias_UPME_jul-sep_2026.pdf
+  - id: capt-216
+    kind: capt
+    edition: "2026-03-25"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/CAPT_216/Acta_CAPT_No_216_firmada.pdf
+  - id: capt-215
+    kind: capt
+    edition: "2025-12-19"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/CAPT_215/Acta_CAPT_No215_firmada.pdf
+  - id: capt-214
+    kind: capt
+    edition: "2025-11-21"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/CAPT_214/Acta_CAPT_No214_Firmada.pdf
+  - id: capt-213
+    kind: capt
+    edition: "2025-10-22"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/CAPT_213/Acta_CAPT_No213_Firmada.pdf
+  - id: capt-212
+    kind: capt
+    edition: "2025-08-26"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/CAPT_212/Acta_CAPT_No212_Firmada.pdf
+  - id: capt-211
+    kind: capt
+    edition: "2025-07-30"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/CAPT_211/Acta_CAPT%20211_Extraordinario_Firmada.pdf
+  - id: capt-210
+    kind: capt
+    edition: "2024-12-20"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/CAPT_210/Acta_CAPT_No210_Firmada.pdf
+  - id: capt-209
+    kind: capt
+    edition: "2024-11-22"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/CAPT_209/CAPT_209_Extraordinario_firmada.pdf
+  - id: capt-208
+    kind: capt
+    edition: "2024-09-27"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/CAPT_208/Acta_CAPT_No208_firmada.pdf
+  - id: capt-207
+    kind: capt
+    edition: "2024-09-06"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/CAPT_207_Convocatorias/Acta_CAPT_No207_Firmada.pdf
+  - id: capt-206
+    kind: capt
+    edition: "2024-07-16"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/CAPT_206/Acta%20CAPT_No206_firmada.pdf
+  - id: capt-205
+    kind: capt
+    edition: "2024-06-21"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/CAPT_205/Acta_CAPT_No205_firmado.pdf
+  - id: capt-204
+    kind: capt
+    edition: "2024-04-26"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/CAPT_204/Acta_CAPT_No204_firmado_20241110165512.pdf
+  - id: capt-203
+    kind: capt
+    edition: "2024-03-15"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/CAPT_203/Acta_CAPT_No203_firmado_20241110165502.pdf
+  - id: capt-202
+    kind: capt
+    edition: "2023-11-10"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/CAPT_202/Acta_CAPT_202_firmado.pdf
+  - id: capt-201
+    kind: capt
+    edition: "2023-09-29"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/CAPT_201/Acta_CAPT_201_firmado.pdf
+  - id: capt-200
+    kind: capt
+    edition: "2023-09-01"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/CAPT_200/Acta_CAPT_200_firmado.pdf
+  - id: capt-199
+    kind: capt
+    edition: "2023-07-28"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/Capt_199/Acta_CAPT_199_firmado.pdf
+  - id: capt-2023-sopo
+    kind: capt
+    edition: "2023-09-15"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/Acta_CAPT_Intermedio_(Sopo)_firmado.pdf
+  - id: capt-198
+    kind: capt
+    edition: "2023-06-21"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/Acta_CAPT_198_firmado.pdf
+  - id: capt-197
+    kind: capt
+    edition: "2022-11-25"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/Acta_CAPT_197_firmado.pdf
+  - id: capt-196
+    kind: capt
+    edition: "2022-11-01"
+    url: https://docs.upme.gov.co/SIMEC/Energia%20Electrica/Documents/CAPT/Actas/Acta_CAPT_196_Firmado.pdf
+  - id: geoviewer-lines
+    kind: geoviewer
+    url: https://geo.upme.gov.co/server/rest/services/Capas_EnergiaElectrica/convocatorias_lineas_transmision/FeatureServer/1
+    required_fields:
+      - cod_convocatoria_upme
+      - fpo_moficada_aprobada
+      - fpo_prevista
+      - porcentaje_avance_num
+      - notas_avance
+      - nombre_ejecutor
+  - id: geoviewer-other
+    kind: geoviewer
+    url: https://geo.upme.gov.co/server/rest/services/Capas_EnergiaElectrica/convocatorias_otros_proyectos/FeatureServer/2
+    required_fields:
+      - convocatorias_asociadas
+      - fpo_moficada_aprobada
+      - fpo_prevista
+      - porcentaje_avance
+      - notas_avance
+  - id: geoviewer-substations
+    kind: geoviewer
+    url: https://geo.upme.gov.co/server/rest/services/Capas_EnergiaElectrica/convocatorias__subestaciones/FeatureServer/3
+    required_fields:
+      - convocatorias_asociadas
+      - nombre_subestacion
+      - municipio
