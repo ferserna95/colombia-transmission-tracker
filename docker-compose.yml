@@ -1,0 +1,16 @@
+# Local use only: single container, SQLite, no login. Do not expose it.
+services:
+  airflow:
+    build:
+      context: .
+      dockerfile: infra/airflow/Dockerfile
+    command: standalone
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_ALL_ADMINS: "true"
+    volumes:
+      - ./dags:/opt/airflow/dags:ro
+      - ./config:/opt/tracker/config:ro
+      - ./data:/opt/tracker/data
