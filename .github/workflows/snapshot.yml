@@ -1,0 +1,36 @@
+name: Geoviewer snapshot
+
+# The geoviewer keeps no history. A missed week cannot be recovered later.
+on:
+  schedule:
+    - cron: "0 11 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: geoviewer-snapshot
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install .
+      - run: bash scripts/geoviewer_release.sh restore data/bronze
+      - id: ingest
+        run: tracker ingest --kind geoviewer
+      # One broken layer must not lose the snapshots of the others.
+      - if: ${{ !cancelled() && (steps.ingest.outcome == 'success' || steps.ingest.outcome == 'failure') }}
+        run: bash scripts/geoviewer_release.sh publish data/bronze
+      # Fails, and so notifies, when UPME publishes a document the manifest lacks.
+      - if: ${{ !cancelled() }}
+        run: tracker discover --fail-on-new
