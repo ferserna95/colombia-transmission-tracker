@@ -18,6 +18,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+databricks = ["databricks-sdk>=0.60,<1"]
 dev = ["mypy>=1.15", "pre-commit>=4", "pytest>=8", "ruff>=0.11", "types-PyYAML"]
 
 [project.scripts]
@@ -38,7 +39,7 @@ strict = true
 files = ["src"]
 
 [[tool.mypy.overrides]]
-module = ["pypdfium2.*"]
+module = ["pypdfium2.*", "databricks.*"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]

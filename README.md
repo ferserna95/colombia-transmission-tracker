@@ -21,6 +21,13 @@ pytest
 
 Running `tracker ingest` again adds nothing unless a source changed.
 
+To copy Bronze to a Databricks volume, create the volume, sign in with the Databricks CLI and run:
+
+```bash
+pip install -e ".[databricks]"
+tracker publish --profile <your-profile> --volume <catalog>.<schema>.<volume> --verify
+```
+
 To run it on a schedule with Airflow, start Docker, run `docker compose up --build` and open <http://localhost:8080>.
 
 ## How it works
@@ -33,6 +40,7 @@ flowchart LR
   I --> D[(documents by SHA-256)]
   I --> P[(text per page)]
   I --> X[(version index)]
+  D & P & X -->|tracker publish| V[(Unity Catalog volume)]
   A[Airflow, weekly] --> I
   H[GitHub Actions, weekly] -->|geoviewer only| I
 ```
