@@ -13,4 +13,6 @@ Download with plain Python, scheduled by Airflow. Bronze is a local folder that 
 ## Consequences
 
 - The same code runs from the CLI, Airflow, GitHub Actions and tests.
-- Copying to the volume is a separate step and is **not built yet**.
+- `tracker publish` copies Bronze to the volume `transmission.bronze.documents`. It uploads only what is missing, writes the index last, and refuses to overwrite versions the local store lacks.
+- The catalog had to be created with SQL. The Free Edition API rejects catalog creation because the workspace uses default storage.
+- Publishing runs by hand, because the Airflow container has no Databricks credentials.
